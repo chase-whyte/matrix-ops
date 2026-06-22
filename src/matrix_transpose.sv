@@ -1,8 +1,6 @@
 
 /*
  * @file      matrix_transpose.sv
- * @copyright Copyright (c) 2025 Turion Space. All rights reserved.
- * @author    Chase Whyte (cwhyte@turionspace.com)
  * @date      12/1/2025
  *
  * @brief    perform matrix transpose on string of input matrix rows using two barrel shifters and 
